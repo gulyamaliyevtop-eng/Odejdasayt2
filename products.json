@@ -25,16 +25,18 @@
    "n": "Qishki kurtka",
    "c": "Erkaklar",
    "p": 599000,
-   "e": "🧥",
-   "s": "M,L,XL"
+   "e": "",
+   "s": "M,L,XL",
+   "img": "images/1797706003455.jpg"
   },
   {
    "id": 4,
    "n": "Yozgi ko'ylak gulli",
    "c": "Ayollar",
    "p": 329000,
-   "e": "👗",
-   "s": "S,M,L"
+   "e": "",
+   "s": "S,M,L",
+   "img": "images/1797706016489.jpg"
   },
   {
    "id": 5,
@@ -49,16 +51,18 @@
    "n": "Sport krossovka",
    "c": "Ayollar",
    "p": 449000,
-   "e": "👟",
-   "s": "36,37,38,39,40"
+   "e": "",
+   "s": "36,37,38,39,40",
+   "img": "images/1797706045990.jpg"
   },
   {
    "id": 7,
    "n": "Bolalar futbolkasi",
    "c": "Bolalar",
    "p": 99000,
-   "e": "👕",
-   "s": "2-3,4-5,6-7"
+   "e": "",
+   "s": "2-3,4-5,6-7",
+   "img": "images/1797706031411.jpg"
   },
   {
    "id": 8,
